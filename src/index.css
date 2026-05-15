@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #3b82f6;
+  --color-surface-bg: #0a0a0b;
+  --color-surface-panel: #111114;
+  --color-surface-sidebar: #0d0d10;
+  --color-border-main: #2d2d30;
+  --color-text-primary: #e0e0e0;
+  --color-text-secondary: #a0a0a0;
+  --color-text-dim: #606060;
+  
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-bg text-text-primary;
+  }
+}

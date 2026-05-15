@@ -1,0 +1,6 @@
+{
+  "name": "School Management System",
+  "description": "A production-ready School Management API with Express and MySQL, featuring distance-based school listing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
